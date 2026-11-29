@@ -32,6 +32,7 @@ Planned
 ### Acknowledgements
 The work has received funding from two national projects, namely POLYTROPON (KRIPIS-GSRT, MIS: 448306), DRASIS, and "AIO IEL –Strategic Planning and Infrastructures of ILSP" projects; it has also received internal funds from ILSP.  The lexicon is being extended and enriched.
 
+### Cite as 
 If you use the resource, please cite it as:
 
 Φωτοπούλου, Α., και Γιούλη, Β. (2017). Από την Έκφραση στο Πολύτροπο: σχεδιασμός και οργάνωση ενός εννοιολογικού λεξικού. Proceedings of the ICGL12, 1, pp. 327-339, Berlin, Edition Romiosini/CeMoG
