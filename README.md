@@ -1,6 +1,11 @@
 # ConceptNet-el
 ConceptNet-el version 2.2 (last update: 2026-11-29) is a computational lexicon of Modern Greek that is conceptually organised as a linguistic ontology. It currently comprises c. 38K tokens (i.e., unique instances of meaning and form combination). In the latest version of the lexicon, prepositions and conjunctions have also been included. Both single- and multi-word entries are included in the lexicon. These are specified for (a) features on lexical-semantic relations (i.e, synonymy, antonymy); (b) lexical relations such as word families, allomorphs, syntactic variants, etc.; (c) morphosyntactic properties (PoS, gender, declension, argument structure, word-specific information, etc.), and (d) morphosemantic relations. Properties of lexical entries have been encoded as attribute-value pairs. 
 
+## Guidelines to open the ontology
+1. Download or clone the repository and keep the three Protégé files together in the same directory. The project refers to the schema and instance files by their exact filenames.
+2. Launch Protégé 3.5 and open ConceptNet-EL-v2.2.pprj. The supplied files were saved in Protégé 3.5 (Build 663) and use the Protégé-Frames CLIPS format.
+3. Use Classes to browse the hierarchy, Slots to inspect relation definitions, and Instances to view lexical entries and concepts.
+
 
 
 ### ConceptNet-EL entries by part of speech
