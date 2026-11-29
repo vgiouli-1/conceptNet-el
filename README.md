@@ -5,15 +5,15 @@ ConceptNet-el version 2.2 (last update: 2026-11-29) is a computational lexicon o
 
 ### ConceptNet-EL entries by part of speech
 
-| Part of speech | Single-word entries | Multiword expressions (MWEs) | Total |
+| Part of speech | Single-word entries | MWEs   | Total |
 |:---------------|--------------------:|-----------------------------:|------:|
-| Adjective      |               6,807 |                           65 |  6,872 |
-| Adverb         |               2,401 |                          473 |  2,874 |
-| Conjunction    |                  14 |                            6 |     20 |
-| Noun           |              18,613 |                        1,987 | 20,600 |
-| Preposition    |                  48 |                            2 |     50 |
-| Verb           |               6,060 |                        1,572 |  7,632 |
-| **Total**      |          **33,943** |                    **4,105** | **38,048** |
+| Adjective      |               6,807 |   65   |  6,872 |
+| Adverb         |               2,401 |  473   |  2,874 |
+| Conjunction    |                  14 |    6   |     20 |
+| Noun           |              18,613 |1,987   | 20,600 |
+| Preposition    |                  48 |    2   |     50 |
+| Verb           |               6,060 |1,572   |  7,632 |
+| **Total**      |          **33,943** |**4,105**| **38,048** |
 
 
 
